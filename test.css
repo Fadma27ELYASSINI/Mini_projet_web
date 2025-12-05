@@ -1,0 +1,385 @@
+/* ---------------------------------------------------
+Déclaration de variables (couleurs)
+--------------------------------------------------- */
+:root{
+--pink: #e72984;           /* Rose principal */
+--light-pink: #fcd1df;     /* Rose clair */
+--text-dark: #825454;         /* Texte foncé */
+}
+
+/* ---------------------------------------------------
+Réinitialisation globale
+--------------------------------------------------- */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-transform: capitalize;
+transition: .2s linear;
+}
+
+/* ---------------------------------------------------
+Vidéo en arrière-plan
+--------------------------------------------------- */
+.video-bg{
+position: fixed;  /* reste collée même au scroll */
+top: 0;
+left: 0;
+width: 100vw;     /* pleine largeur écran */
+height: 100vh;    /* pleine hauteur écran */
+object-fit: cover;/* couvre tout sans déformer */
+z-index: -2;      /* derrière tout le contenu */
+opacity: 0.85;    /* légère transparence */
+}
+
+/* ---------------------------------------------------
+Couche rose légère au-dessus de la vidéo
+--------------------------------------------------- */
+body::before{
+content: "";
+position: fixed;
+top: 0; left: 0;
+width: 100%;
+height: 100%;
+background: rgba(255, 200, 220, 0.18); /* voile rose */
+z-index: -1; /* au-dessus de la vidéo mais derrière le site */
+}
+
+/* ---------------------------------------------------
+Style du header (menu + logo)
+--------------------------------------------------- */
+header{
+position: fixed;
+top: 0; left: 0; right: 0;
+background: #fffbfb;
+padding: 1.5rem 9%;
+display: flex;
+align-items: center;
+justify-content: space-between; /* Menu à droite */
+z-index: 1000;
+box-shadow: 0 0.3rem 1rem rgba(0,0,0,.2);
+}
+
+/* Logo */
+.logo{
+font-size: 2rem;
+font-weight: bold;
+color: var(--text-dark);
+margin-left: -30px;
+}
+.logo span{
+color: var(--pink); /* le point rose */
+}
+
+/* Menu de navigation */
+.navbar a{
+font-size: 1.1rem;
+margin-left: 1.5rem;
+text-decoration: none;
+color: var(--text-dark);
+}
+.navbar a:hover{
+color: var(--pink);
+font-size: 1.2rem;
+}
+header img {
+    height: 60px;
+    width: auto;
+    border-radius: 50%; /*sert à arrondir les coins d’un élément*/
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+
+
+/* ---------------------------------------------------
+SECTION PRINCIPALE (home)
+--------------------------------------------------- */
+.home{
+padding: 8rem 9% 2rem; /* espace sous le header */
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+/* Texte à gauche */
+.home .content {
+max-width: 550px;
+margin-top: -30px; /* décale l'élément 10px vers le haut */
+}
+
+.home .content h1{
+font-size: 3.5rem;
+color: var(--text-dark);
+}
+.home .content h3{
+font-size: 2rem;
+color: var(--pink);
+margin: 1rem 0;
+}
+.home .content p{
+font-size: 1rem;
+color: #5c3c3c;
+margin-bottom: 2rem;
+}
+
+/* Bouton */
+.btn{
+background: var(--pink);
+color: #fff;
+padding: .8rem 2rem;
+border-radius: 20px;
+text-decoration: none;
+font-size: 1.2rem;
+}
+
+/* ======== STYLE GLOBAL ======== */
+
+/* Style général du corps de la page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff7f7;   /* couleur douce */
+    color: #333;
+}
+body {
+    padding-top: 80px; /* mettez la hauteur approximative du header ici */
+}
+nav a:hover {
+    color: #c27d7d;
+}
+
+/* ======== MENU ======== */
+nav ul {
+    list-style: none;          /* enlever les puces */
+    padding: 0;
+    margin: 0;
+    display: flex;             /* aligner en ligne */
+    justify-content: center;
+    background-color: #ffdde2;
+}
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;     /* enlever le soulignement */
+    color: #444;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Effet quand la souris passe sur un lien */
+nav ul li a:hover {
+    background-color: #ffb3c6;
+    color: white;
+}
+
+/* ======== CARDS DES CATÉGORIES ======== */
+/* SECTION DES CATÉGORIES EN RECTANGLE */
+.categories-rect {
+    width: 80%;                 /* largeur du bloc */
+    margin: 0 auto;             /* centrer sur la page */
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;     /* un sous l'autre */
+    gap: 20px;                  /* espace entre rectangles */
+}
+.choco{
+    text-decoration: none;
+}
+.cat-card {
+    display: block;
+    padding: 18px;
+    background-color: #ffe0e0;  /* rose pastel */
+    text-align: center;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #7b5e5e;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    
+}
+
+/* Effet au survol */
+.cat-card:hover {
+    background-color: #ffbcbc;
+    transform: translateY(-4px);
+    color: white;
+}
+/* Style général de la page About */
+.about {
+    max-width: 900px;               /* Limite la largeur du texte pour un beau rendu */
+    margin: 50px auto;              /* Centre tout le bloc */
+    padding: 20px;
+    background: #fff;               /* Fond blanc pour que le texte soit lisible */
+    border-radius: 15px;            /* Coins arrondis */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);   /* Ombre douce */
+}
+
+/* Titre principal */
+.about h1 {
+    text-align: center;
+    color: #8b4a2f;                 /* Marron chocolat */
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* Sous-titres */
+.about h2 {
+    color: #d17a9b;                  /* Rose doux */
+    font-size: 24px;
+    margin-top: 25px;
+}
+
+/* Texte */
+.about p {
+    line-height: 1.7;                /* Espace agréable entre les lignes */
+    font-size: 17px;
+    color: #444;
+}
+
+/* Liste des avantages */
+.about ul {
+    margin-left: 20px;
+    color: #555;
+}
+
+.about ul li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+/* Section Contact */
+.contact {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.contact h2 {
+    text-align: center;
+    color: #8b4a2f;             /* Marron chocolat */
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.contact p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Formulaire de contact */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #8b4a2f;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 2px solid #f3c4d4;      /* Rose très doux */
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #d17a9b;          /* Rose plus foncé */
+}
+
+.contact-form button {
+    padding: 12px;
+    background: #d17a9b;           /* Rose */
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #b86387;           /* Rose foncé */
+}
+
+/* Bloc des infos */
+.infos {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #f3c4d4;
+}
+
+.infos h3 {
+    color: #8b4a2f;
+    margin-bottom: 10px;
+}
+
+.infos p {
+    color: #444;
+    font-size: 16px;
+ 
+}
+
+/* ------------------------- */
+/* PC – écran large          */
+/* ------------------------- */
+.hamburger {
+    display: none; /* الهامبرغر مخفي فالحاسوب */
+}
+
+#menu {
+    display: flex;  /* المينيو ظاهر فالحاسوب */
+    gap: 20px;
+}
+
+
+
+/* ------------------------- */
+/* TELEPHONE – écran petit   */
+/* ------------------------- */
+@media (max-width: 768px) {
+
+    /* الهامبرغر يبان */
+    .hamburger {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        padding: 10px;
+    }
+
+    /* المينيو يختفي فالهاتف حتى نضغط على الهامبرغر */
+    #menu {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: white;
+        flex-direction: column;
+        width: 200px;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    #menu a {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+    }
+}

@@ -1,0 +1,186 @@
+<!-- Déclare le type de document -->
+
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+```
+<!-- Rendre le site responsive sur téléphone -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Titre de la page -->
+<title>gift</title>
+
+<!-- Lien vers le fichier CSS -->
+<link rel="stylesheet" href="test.css">
+```
+
+</head>
+
+<body>
+
+```
+<!-- 🔸 Vidéo en arrière-plan (background dynamique) -->
+<!-- autoplay = démarre seul | muted = obligatoire pour autoplay | loop = répète -->
+<video autoplay muted loop class="video-bg">
+    <source src="Valentine06.mp4" type="video/mp4">
+</video>
+
+<!-- 🔸 HEADER : logo + menu -->
+<header>
+    <!-- Logo du site -->
+     <img src="logomake.jpeg" alt="logo du site">
+    <div class="logo">MAKE FEEL<span></span></div>
+    <script src="test.js"></script>
+    <div class="hamburger" onclick="toggleMenu()" >&#9776;</div>
+    
+    <!-- Barre de navigation (menu à droite) -->
+    <nav class="navbar" id="menu">
+        <a href="#homme">Home</a>
+        <a href="#Products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+        <!-- Icônes à droite -->
+        <a href="#"><i class="fa fa-heart"></i></a>
+        <a href="#"><i class="fa fa-shopping-cart"></i></a>
+    </nav>
+</header>
+
+<!-- 🔸 SECTION PRINCIPALE : texte + image -->
+<section id="homme" class="home">
+
+    <!-- Partie gauche : textes -->
+    <div class="content">
+        <h1>Bienvenue sur MAKE FEEL </h1>
+        <h3>Faites plaisir à vos proches avec des surprises uniques</h3>
+        <p>
+            Découvrez notre sélection de cadeaux originaux et personnalisés : chocolats, fleurs, objets créatifs et bien plus encore. Que ce soit pour un anniversaire, une fête spéciale ou juste pour dire "je pense à toi", nous vous aidons à créer des moments mémorables. Explorez, choisissez et émerveillez vos proches !
+        </p>
+
+        <!-- Bouton -->
+        <a href="#Products" class="btn">consulter</a>
+    </div>
+
+    <!-- Partie droite : image -->
+</section>
+<br><br><br><br>
+<!-- ======== CONTENU DES CATÉGORIES ======== -->
+    <section id="Products" class="categories-rect">
+
+        <!-- Catégorie 1 -->
+        <div class="cat-card" id="fleurs">
+            <a href="fleurs.html"><h2> Fleurs</h2></a>
+            <p> toutes sortes de fleurs fraîches ou séchées.</p>
+        </div>
+        <div class="cat-card" id="chocolat" >
+           <a href="chocolate.html"> <h2>Chocolat </h2></a>
+            <p> tous les goûts de chocolat </p>
+        </div>
+
+        <!-- Catégorie 2 -->
+        <div class="cat-card" id="jouets">
+           <a href="jouet.html"><h2>Jouets</h2></a>
+            <p>Des peluches, jeux éducatifs et puzzles pour petits et grands</p>
+        </div>
+
+        <!-- Catégorie 3 -->
+         <style > 
+         a{
+            text-decoration: none;
+         } 
+         </style>
+        <div class="cat-card" id="accessoires">
+           <a href="accessoires.html"> <h2>bijoux</h2></a>
+            <p> colliers, bracelets, bagues…</p>
+        </div>
+
+        <!-- Catégorie 4 -->
+        <div class="cat-card" id="box">
+            <a href="box.html"><h2>Box cadeaux</h2></a>
+            <p> Study Box, SkinCare Box, Deen Box…</p>
+        </div>
+
+        <!-- Catégorie 5 -->
+        <div class="cat-card" id="autre">
+            <a href="autres.html" ><h2>Autres idées</h2></a>
+            <p> livres, accessoires déco, gadgets…</p>
+        </div>
+        
+
+    </section>
+    <br><br><br><br><br><br><br><br>
+    
+        <!-- Section À propos -->
+
+    <section class="about" id="about">
+            <h1>À propos de Nous</h1>
+
+
+        <p>
+            Bienvenue dans notre univers dédié aux filles !
+            Ici, nous rassemblons les plus belles idées de cadeaux pour rendre chaque moment spécial :
+             anniversaire, réussite scolaire, fête ou simple envie de faire plaisir.
+        </p>
+
+        <h2>Notre Mission</h2>
+        <p>
+            Nous voulons aider chacun à trouver le cadeau parfait : mignon, tendance et adapté à la personnalité de chaque fille. 
+            Notre objectif est de vous proposer des inspirations uniques qui créent des sourires, de la surprise et de beaux souvenirs.
+        </p>
+
+        <h2>Notre Histoire</h2>
+        <p>
+            Notre projet a commencé en 2024 avec une idée simple :
+             offrir un espace où trouver rapidement un cadeau parfait pour une fille peut devenir facile, agréable et inspirant.
+        </p>
+
+        <h2>Ce Que Nous Proposons</h2>
+        <p> Ce Que Nous Proposons
+
+        Nous vous proposons une sélection variée d’idées cadeaux pensées 
+        spécialement pour faire plaisir :</p>
+        <ul>
+            <li>Fleurs</li>
+            <li>Chocolat</li>
+            <li> Bijoux</li>
+            <li>Box cadeaux</li>
+            <li>jouets</li>
+            <li>Autres</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>Vous pouvez nous écrire à : <strong>Makefeel@example.com</strong></p>
+    </section>
+    <br><br><br><br><br><br><br><br>
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <h2>Contactez-nous</h2>
+        <p>Vous pouvez nous écrire pour toute question, commande ou information.</p>
+
+        <form class="contact-form">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" placeholder="Votre nom">
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" placeholder="Votre email">
+
+            <label for="message">Message :</label>
+            <textarea id="message" rows="5" placeholder="Votre message..."></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+
+        <div class="infos">
+            <h3>Nos Informations</h3>
+            <p><strong>Email :</strong> Makefeel@example.com</p>
+            <p><strong>Téléphone :</strong> +212 6 00 00 00 00</p>
+            <p><strong>Adresse :</strong> Marrakech, Maroc</p>
+        </div>
+    </section>
+</body>
+</html>
